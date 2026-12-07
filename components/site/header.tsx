@@ -5,16 +5,10 @@ import { useEffect, useState } from "react"
 
 import { buttonVariants } from "@/components/ui/button"
 import { Link, usePathname } from "@/i18n/navigation"
-import { site } from "@/lib/site"
+import { site, telHref } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 import { LanguageSwitcher } from "./language-switcher"
-
-const SECTIONS = [
-  ["approach", "generalkivitelezes"],
-  ["promise", "irasban"],
-  ["contact", "kapcsolat"],
-] as const
 
 export function Header() {
   const t = useTranslations("nav")
@@ -50,39 +44,18 @@ export function Header() {
         >
           {t("brand")}
         </Link>
-        <div className="flex items-center gap-1 min-[420px]:gap-2 md:gap-7">
-          <nav className="hidden xl:block">
-            <ul className="flex gap-7 text-base">
-              {SECTIONS.map(([key, hash]) => (
-                <li key={key}>
-                  <Link
-                    href={{ pathname: "/", hash }}
-                    className="whitespace-nowrap underline-offset-4 hover:underline"
-                  >
-                    {t(key)}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          {site.phone ? (
-            <a
-              href={`tel:${site.phone.replace(/\s/g, "")}`}
-              className="hidden text-lg font-semibold whitespace-nowrap md:block"
-            >
-              {site.phone}
-            </a>
-          ) : null}
+        <div className="flex items-center gap-1 min-[420px]:gap-2 md:gap-5">
           <LanguageSwitcher />
-          <Link
-            href={{ pathname: "/", hash: "kapcsolat" }}
+          <a
+            href={telHref}
+            aria-label={t("callFull", { phone: site.phone })}
             className={buttonVariants({
-              className: "h-11 px-3 whitespace-nowrap md:px-4",
+              className: "h-11 px-3 whitespace-nowrap md:px-4 md:text-lg",
             })}
           >
-            <span className="min-[420px]:hidden">{t("ctaShort")}</span>
-            <span className="hidden min-[420px]:inline">{t("cta")}</span>
-          </Link>
+            <span className="md:hidden">{t("call")}</span>
+            <span className="hidden md:inline">{site.phone}</span>
+          </a>
         </div>
       </div>
     </header>

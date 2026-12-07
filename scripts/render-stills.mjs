@@ -1,4 +1,4 @@
-// Renders the hero posters and section images from the real 3D scene, so the
+// Renders the hero posters from the real 3D scene, so the
 // poster matches the canvas pixel for pixel. Run `pnpm dev` first, then:
 //   pnpm render:stills              all stills
 //   pnpm render:stills hero-plan    one still
@@ -14,8 +14,6 @@ const ALL = [
   "hero-finished",
   "hero-compact",
   "hero-plan-phone",
-  "detail-gable",
-  "detail-shell",
 ]
 // Stills of the phone layout are taken at a phone's size.
 const PHONE = { viewport: { width: 430, height: 932 }, deviceScaleFactor: 2 }

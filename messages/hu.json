@@ -1,26 +1,22 @@
 {
   "meta": {
-    "title": "Pál Bau | Családi házak generálkivitelezése, Pest vármegye",
-    "description": "A Pál Bau generálkivitelező családi házakat épít Pest vármegyében, az alaptól a kulcsátadásig. Kérjen időpontot, és nézze meg a bemutatóházat.",
-    "imprintTitle": "Impresszum | Pál Bau",
-    "privacyTitle": "Adatvédelmi tájékoztató | Pál Bau",
-    "notFoundTitle": "Az oldal nem található | Pál Bau"
+    "title": "Sándor Házak | Kulcsrakész házépítés",
+    "description": "Kulcsrakész házépítés 30 év tapasztalattal. Bruttó alapterületre 444 000 Ft/m²-től. Hívjon: +36 30 549 4075, vagy írjon: sandorhazak@gmail.com.",
+    "imprintTitle": "Impresszum | Sándor Házak",
+    "privacyTitle": "Adatvédelmi tájékoztató | Sándor Házak",
+    "notFoundTitle": "Az oldal nem található | Sándor Házak"
   },
   "nav": {
-    "brand": "Pál Bau",
+    "brand": "Sándor Házak",
     "skip": "Ugrás a tartalomra",
-    "approach": "Mit vállalunk",
-    "contact": "Kapcsolat",
-    "cta": "Időpontot kérek",
-    "ctaShort": "Időpont",
     "language": "Nyelv",
-    "home": "Pál Bau, kezdőlap",
-    "promise": "Írásban"
+    "home": "Sándor Házak, kezdőlap",
+    "call": "Hívjon",
+    "callFull": "Hívjon: {phone}"
   },
   "hero": {
-    "title": "Családi házak építése, az alaptól a kulcsokig.",
-    "lead": "A Pál Bau generálkivitelező Pest vármegyében. Az építkezés minden részéért mi felelünk.",
-    "cta": "Időpontot kérek",
+    "title": "Kulcsrakész házépítés",
+    "cta": "Hívjon: {phone}",
     "hint": "Görgessen lefelé, és a ház felépül.",
     "alt": "Modern, fehér villa építészeti makettje két magas szárnnyal, cseréptetős középső résszel, nagy üvegfelületekkel, terasszal és medencével.",
     "phases": {
@@ -48,53 +44,13 @@
         "name": "Terasz",
         "text": "Elkészül a terasz. Kész az otthon."
       }
-    }
-  },
-  "approach": {
-    "number": "1",
-    "title": "Mit jelent a generálkivitelezés?",
-    "body": "Ön egy szerződést köt, a többit mi szervezzük.",
-    "points": {
-      "people": {
-        "title": "Szakemberek",
-        "text": "Mi keressük meg és hangoljuk össze a szakembereket."
-      },
-      "materials": {
-        "title": "Anyagok",
-        "text": "Mi rendeljük meg az anyagokat, és időzítjük a szállítást."
-      },
-      "responsibility": {
-        "title": "Felelősség",
-        "text": "Ha kérdése van, vagy hibát talál, minket hív."
-      }
     },
-    "caption": "A ház modellje. Illusztráció.",
-    "termsTitle": "Szerkezetkész vagy kulcsrakész?",
-    "termsNote": "Ezek a szavak cégenként mást jelenthetnek. Ezért a szerződésben tételesen leírjuk, mi készül el.",
-    "terms": {
-      "structural": {
-        "title": "Szerkezetkész",
-        "text": "Elkészül az alap, a falak és a tető. A belső munkák még hátravannak.",
-        "imageAlt": "A ház modellje szerkezetkész állapotban: alap, falak és tető, még ablakok és belső munkák nélkül."
-      },
-      "turnkey": {
-        "title": "Kulcsrakész",
-        "text": "A ház beköltözhető állapotban készül el.",
-        "imageAlt": "A kész ház modellje ablakokkal, berendezett szobákkal, és terasszal."
-      }
-    }
-  },
-  "showroom": {
-    "title": "Nézze meg személyesen.",
-    "body": "Az irodánk egy bemutatóház. Itt a saját szemével láthatja a munkánkat, és nyugodtan átbeszéljük az elképzeléseit. A látogatáshoz előzetes egyeztetés szükséges.",
-    "addressPending": "A pontos címet az időpont egyeztetésekor adjuk meg."
+    "experience": "30 év tapasztalat.",
+    "price": "Bruttó alapterületre 444 000 Ft/m²-től."
   },
   "contact": {
-    "number": "3",
-    "title": "Beszéljünk a házáról.",
-    "body": "Írja meg, milyen házat tervez, és felvesszük Önnel a kapcsolatot.",
-    "book": "Időpontot foglalok",
-    "bookNote": "A foglalás a Cal.com oldalán történik.",
+    "title": "Hívjon, vagy írjon nekünk.",
+    "body": "Mondja el, milyen házat tervez, és ajánlatot adunk rá.",
     "phoneLabel": "Telefon",
     "emailLabel": "E-mail",
     "form": {
@@ -120,10 +76,15 @@
       "consent": "Az üzenet elküldéséhez fogadja el az adatvédelmi tájékoztatót.",
       "invalid": "Az üzenet nem ment el. Ellenőrizze a mezőket, és küldje el újra.",
       "unavailable": "Az üzenet nem ment el, mert a küldés most nem működik. Próbálja újra néhány perc múlva."
+    },
+    "facts": {
+      "turnkey": "Kulcsrakész házépítés",
+      "price": "Bruttó alapterületre 444 000 Ft/m²-től",
+      "experience": "30 év tapasztalat"
     }
   },
   "footer": {
-    "role": "Családi házak generálkivitelezése, Pest vármegye",
+    "role": "Kulcsrakész házépítés, 30 év tapasztalattal",
     "imprint": "Impresszum",
     "privacy": "Adatvédelem",
     "rights": "Minden jog fenntartva."
@@ -146,7 +107,7 @@
     },
     "privacy": {
       "title": "Adatvédelmi tájékoztató",
-      "intro": "Ez a tájékoztató azt mutatja be, hogyan kezeljük az Ön személyes adatait, amikor a weboldalon üzenetet küld vagy időpontot foglal.",
+      "intro": "Ez a tájékoztató azt mutatja be, hogyan kezeljük az Ön személyes adatait, amikor a weboldalon üzenetet küld.",
       "controllerHeading": "Adatkezelő",
       "sections": {
         "data": {
@@ -163,7 +124,7 @@
         },
         "processors": {
           "title": "Kik férnek hozzá",
-          "body": "Az üzenetek kézbesítésében a Resend, a weboldal üzemeltetésében a Vercel közreműködik. Mindkét szolgáltató az Amerikai Egyesült Államokban is kezelhet adatokat. Ha a Cal.com oldalán foglal időpontot, a foglalás adatait a Cal.com is kezeli, a saját tájékoztatója szerint."
+          "body": "Az üzenetek kézbesítésében a Resend, a weboldal üzemeltetésében a Vercel közreműködik. Mindkét szolgáltató az Amerikai Egyesült Államokban is kezelhet adatokat."
         },
         "cookies": {
           "title": "Sütik",
@@ -180,39 +141,5 @@
     "title": "Ezt az oldalt nem találjuk.",
     "body": "A cím megváltozott, vagy elírás történt. A kezdőlapon mindent megtalál.",
     "back": "Vissza a kezdőlapra"
-  },
-  "promise": {
-    "number": "2",
-    "title": "Amit írásban kap.",
-    "intro": "Sok építkezési vita abból indul, hogy valami csak szóban hangzott el. Ezért a fontos dolgok a szerződésbe kerülnek.",
-    "items": {
-      "scope": {
-        "question": "Pontosan mi van az árban?",
-        "answer": "A szerződés mellékletében tételesen szerepel, mi készül el és miből. Az is, mi nincs benne, például a kerítés."
-      },
-      "price": {
-        "question": "Mennyi lesz a végső ár?",
-        "answer": "Az árat a szerződés rögzíti. Minden változtatás költségét előre megmondjuk, és csak az Ön jóváhagyásával készül el."
-      },
-      "time": {
-        "question": "Mikor lesz kész a ház?",
-        "answer": "Az ütemterv és az átadás határideje a szerződésben szerepel. Ha valami változik, időben szólunk."
-      },
-      "payment": {
-        "question": "Mikor kell fizetnem?",
-        "answer": "Részletekben, az elkészült munka szerint. Az összegeket és az időpontokat előre rögzítjük."
-      },
-      "defects": {
-        "question": "Kihez fordulhatok, ha hibát találok?",
-        "answer": "Hozzánk. A jótállás feltételeit a szerződés tartalmazza."
-      },
-      "inspection": {
-        "question": "Ellenőrizhetem a munkát?",
-        "answer": "Igen, egyeztetés után bármikor. Saját műszaki ellenőrt is hívhat."
-      }
-    },
-    "cardsLabel": "Mi kerül a szerződésbe",
-    "previous": "Előző kérdés",
-    "next": "Következő kérdés"
   }
 }

@@ -1,26 +1,22 @@
 {
   "meta": {
-    "title": "Pál Bau | General contractor for family homes, Pest County",
-    "description": "Pál Bau is a general contractor building family homes in Pest County, Hungary, from foundation to handover. Book a call or tour the showroom house.",
-    "imprintTitle": "Legal notice | Pál Bau",
-    "privacyTitle": "Privacy policy | Pál Bau",
-    "notFoundTitle": "Page not found | Pál Bau"
+    "title": "Sándor Házak | Turnkey house building",
+    "description": "Turnkey house building with 30 years of experience. From HUF 444,000 per m² of gross floor area. Call +36 30 549 4075 or email sandorhazak@gmail.com.",
+    "imprintTitle": "Legal notice | Sándor Házak",
+    "privacyTitle": "Privacy policy | Sándor Házak",
+    "notFoundTitle": "Page not found | Sándor Házak"
   },
   "nav": {
-    "brand": "Pál Bau",
+    "brand": "Sándor Házak",
     "skip": "Skip to content",
-    "approach": "What we do",
-    "contact": "Contact",
-    "cta": "Book a call",
-    "ctaShort": "Book",
     "language": "Language",
-    "home": "Pál Bau, home",
-    "promise": "In writing"
+    "home": "Sándor Házak, home",
+    "call": "Call us",
+    "callFull": "Call us: {phone}"
   },
   "hero": {
-    "title": "Family homes built, from foundation to keys.",
-    "lead": "Pál Bau is a general contractor in Pest County, Hungary. We answer for every part of the build.",
-    "cta": "Book a call",
+    "title": "Turnkey house building",
+    "cta": "Call us: {phone}",
     "hint": "Scroll down and the house builds itself.",
     "alt": "Architectural model of a modern white villa with two tall wings, a tiled centre, large glazing, and a terrace with a pool.",
     "phases": {
@@ -48,53 +44,13 @@
         "name": "Terrace",
         "text": "The terrace is finished. The home is ready."
       }
-    }
-  },
-  "approach": {
-    "number": "1",
-    "title": "What does a general contractor do?",
-    "body": "You sign one contract. We organise the rest.",
-    "points": {
-      "people": {
-        "title": "Tradespeople",
-        "text": "We find the tradespeople and coordinate their work."
-      },
-      "materials": {
-        "title": "Materials",
-        "text": "We order the materials and time the deliveries."
-      },
-      "responsibility": {
-        "title": "Responsibility",
-        "text": "If you have a question or find a fault, you call us."
-      }
     },
-    "caption": "Model of the house. Illustration.",
-    "termsTitle": "Shell or turnkey?",
-    "termsNote": "These words can mean different things from one company to the next. That is why the contract lists exactly what will be built.",
-    "terms": {
-      "structural": {
-        "title": "Shell (szerkezetkész)",
-        "text": "The foundation, walls and roof are finished. The interior work is still to come.",
-        "imageAlt": "Model of the house as a shell: foundation, walls and roof, with no windows or interior yet."
-      },
-      "turnkey": {
-        "title": "Turnkey (kulcsrakész)",
-        "text": "The house is finished and ready to move into.",
-        "imageAlt": "Model of the finished house, with windows, furnished rooms, and a terrace."
-      }
-    }
-  },
-  "showroom": {
-    "title": "See it for yourself.",
-    "body": "Our office is a showroom house. Here you can see our work with your own eyes, and we can talk through your ideas without hurry. Visits are by appointment.",
-    "addressPending": "We will share the exact address when we arrange your visit."
+    "experience": "30 years of experience.",
+    "price": "From HUF 444,000 per m² of gross floor area."
   },
   "contact": {
-    "number": "3",
-    "title": "Let's talk about your house.",
-    "body": "Tell us what kind of house you are planning, and we will get in touch.",
-    "book": "Book a time",
-    "bookNote": "Booking takes place on Cal.com.",
+    "title": "Call us or write to us.",
+    "body": "Tell us what kind of house you are planning, and we will give you a quote.",
     "phoneLabel": "Phone",
     "emailLabel": "Email",
     "form": {
@@ -120,10 +76,15 @@
       "consent": "Accept the privacy policy to send your message.",
       "invalid": "The message was not sent. Check the fields and send it again.",
       "unavailable": "The message was not sent because sending is not working right now. Try again in a few minutes."
+    },
+    "facts": {
+      "turnkey": "Turnkey house building",
+      "price": "From HUF 444,000 per m² of gross floor area",
+      "experience": "30 years of experience"
     }
   },
   "footer": {
-    "role": "General contractor for family homes, Pest County, Hungary",
+    "role": "Turnkey house building, 30 years of experience",
     "imprint": "Legal notice",
     "privacy": "Privacy",
     "rights": "All rights reserved."
@@ -146,7 +107,7 @@
     },
     "privacy": {
       "title": "Privacy policy",
-      "intro": "This policy explains how we handle your personal data when you send a message or book a time through this website.",
+      "intro": "This policy explains how we handle your personal data when you send a message through this website.",
       "controllerHeading": "Data controller",
       "sections": {
         "data": {
@@ -163,7 +124,7 @@
         },
         "processors": {
           "title": "Who has access",
-          "body": "Resend helps deliver messages and Vercel helps run the website. Both providers may also process data in the United States. If you book a time on Cal.com, Cal.com also handles the booking details under its own policy."
+          "body": "Resend helps deliver messages and Vercel helps run the website. Both providers may also process data in the United States."
         },
         "cookies": {
           "title": "Cookies",
@@ -180,39 +141,5 @@
     "title": "We can't find this page.",
     "body": "The address has changed or contains a typo. Everything is on the home page.",
     "back": "Back to the home page"
-  },
-  "promise": {
-    "number": "2",
-    "title": "What you get in writing.",
-    "intro": "Many building disputes start because something was only agreed verbally. So the important things go into the contract.",
-    "items": {
-      "scope": {
-        "question": "What exactly does the price include?",
-        "answer": "An attachment to the contract lists what will be built and from what. It also lists what is not included, such as the fence."
-      },
-      "price": {
-        "question": "What will the final price be?",
-        "answer": "The contract sets the price. We tell you the cost of any change first, and it only goes ahead with your approval."
-      },
-      "time": {
-        "question": "When will the house be finished?",
-        "answer": "The schedule and the handover date are in the contract. If anything changes, we tell you in good time."
-      },
-      "payment": {
-        "question": "When do I have to pay?",
-        "answer": "In instalments, according to the work completed. The amounts and dates are agreed in advance."
-      },
-      "defects": {
-        "question": "Who do I contact if I find a fault?",
-        "answer": "Us. The warranty terms are in the contract."
-      },
-      "inspection": {
-        "question": "Can I check the work?",
-        "answer": "Yes, at any time by arrangement. You can also bring your own independent inspector."
-      }
-    },
-    "cardsLabel": "What goes into the contract",
-    "previous": "Previous question",
-    "next": "Next question"
   }
 }

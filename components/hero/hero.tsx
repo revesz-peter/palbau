@@ -12,8 +12,8 @@ import { getImageProps } from "next/image"
 import { useRef, useState, useSyncExternalStore } from "react"
 
 import { buttonVariants } from "@/components/ui/button"
-import { Link } from "@/i18n/navigation"
 import { EASE } from "@/lib/motion"
+import { site, telHref } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 import { PHASES, SCENE_QUERY, STAGE_QUERY } from "./phases"
@@ -183,18 +183,27 @@ export function Hero() {
           >
             {t("title")}
           </h1>
-          <p className="mt-5 max-w-[34ch] text-xl leading-normal text-pretty">
-            {t("lead")}
+          <p className="mt-5 text-xl leading-normal">{t("experience")}</p>
+          <p className="mt-2 max-w-[24ch] text-2xl leading-snug font-semibold text-pretty md:text-3xl">
+            {t("price")}
           </p>
-          <Link
-            href={{ pathname: "/", hash: "kapcsolat" }}
-            className={buttonVariants({
-              size: "lg",
-              className: "mt-7 h-14 px-7 text-lg",
-            })}
-          >
-            {t("cta")}
-          </Link>
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a
+              href={telHref}
+              className={buttonVariants({
+                size: "lg",
+                className: "h-14 px-7 text-lg",
+              })}
+            >
+              {t("cta", { phone: site.phone })}
+            </a>
+            <a
+              href={`mailto:${site.email}`}
+              className="inline-flex min-h-11 items-center text-lg underline underline-offset-4"
+            >
+              {site.email}
+            </a>
+          </div>
           {immersive ? <p className="mt-4 text-base">{t("hint")}</p> : null}
         </motion.div>
       </div>

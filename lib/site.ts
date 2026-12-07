@@ -1,9 +1,8 @@
-// Facts about the business. A null value is not published: the page either
-// hides the item or, on the legal pages, marks it as still to be filled in.
+// Facts about the business. A null value is not published: on the legal pages
+// it is marked as still to be filled in.
 export const site = {
-  showroomAddress: null as string | null,
-  phone: null as string | null,
-  email: null as string | null,
+  phone: "+36 30 549 4075",
+  email: "sandorhazak@gmail.com",
   company: {
     name: null as string | null,
     seat: null as string | null,
@@ -12,11 +11,7 @@ export const site = {
   },
 }
 
-export function getCalUrl() {
-  const link = process.env.NEXT_PUBLIC_CAL_LINK?.trim()
-  if (!link) return null
-  return link.startsWith("http") ? link : `https://cal.com/${link}`
-}
+export const telHref = `tel:${site.phone.replace(/\s/g, "")}`
 
 export function getSiteUrl() {
   if (process.env.NEXT_PUBLIC_SITE_URL) return process.env.NEXT_PUBLIC_SITE_URL
